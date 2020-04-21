@@ -1,1 +1,1 @@
-Rememeber; the Flicker Documentation isn't official!
+Remember; the Flicker Documentation isn't official!
